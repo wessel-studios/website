@@ -1,0 +1,6 @@
+import { Principles } from "@/components/principles";
+import { BrandPlayground } from "@/components/brand-playground";
+export const metadata = { title: "Brand guide", description: "The Wessel Studios identity: principles, typography, palette, wordmark, motion, and downloadable brand assets.", alternates: { canonical: "/brand" } };
+export default function Brand() {
+  return <main id="main" className="section index-page brand-page"><p className="eyebrow">Wessel Studios / Living brand guide / 01</p><h1>A recognizable identity.<br />Room to explore.</h1><p className="index-intro">The ideas, details, and tools behind Wessel Studios. A practical guide to making the brand feel like itself, wherever it shows up.</p><nav className="brand-nav" aria-label="Brand guide sections">{["Foundations","Wordmark","Palette","Typography","Motion","Downloads"].map(s=><a key={s} href={`#${s.toLowerCase()}`}>{s}</a>)}</nav><section id="foundations" className="brand-section"><p className="eyebrow">01 / Foundations</p><h2 className="brand-manifesto">IMAGINE.<br />BUILD.<br />GROW.</h2><p>Creative thinking, technical execution, and audience growth belong together. The identity reflects that intersection: confident typography, warm space, and geometry that leaves room for experimentation.</p><Principles/></section><BrandPlayground/></main>;
+}

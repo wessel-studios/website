@@ -1,0 +1,7 @@
+.truebadore-lockup{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;min-height:300px;padding:32px 12px;color:var(--project-ink)}
+.truebadore-lockup img{display:block;width:75%;max-width:320px;height:auto}
+.truebadore-lockup>span{font-family:var(--font-body),sans-serif;font-weight:800;font-size:clamp(1.1rem,2.3vw,2rem);letter-spacing:.15em;line-height:1.2;text-indent:.15em}
+.truebadore-lockup-detail{min-height:400px;gap:32px}
+.truebadore-lockup-detail img{max-width:440px}
+.truebadore-lockup-detail>span{font-size:clamp(1.25rem,3.5vw,3rem)}
+@media(max-width:700px){.truebadore-lockup{min-height:240px;gap:22px;padding:28px 0}.truebadore-lockup>span{font-size:clamp(1rem,5vw,1.7rem)}.truebadore-lockup-detail{min-height:300px}.truebadore-lockup-detail>span{font-size:clamp(1.1rem,5vw,2rem)}}

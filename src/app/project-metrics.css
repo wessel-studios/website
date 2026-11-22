@@ -1,0 +1,5 @@
+.project-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:40px 0 0}
+.project-metrics>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:18px;padding:28px 0;border-top:1px solid color-mix(in srgb,var(--project-ink) 25%,transparent)}
+.project-metrics dt{font-size:.8rem;line-height:1.6;max-width:280px}
+.project-metrics dd{margin:0;font-size:clamp(1.5rem,2.5vw,2.4rem);line-height:1.2;letter-spacing:-.04em;font-weight:700}
+@media(max-width:700px){.project-metrics{grid-template-columns:1fr;gap:8px}.project-metrics>div{padding:22px 0;gap:12px}}

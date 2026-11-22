@@ -1,0 +1,4 @@
+export function JourneyVisual({ type }: { type: "print" | "influences" }) {
+  if (type === "influences") return <figure className="influence-map"><div><span>01</span><strong>Space</strong><p>Cosmic imagery<br />Depth & dimension</p></div><div><span>02</span><strong>Zen</strong><p>Balance<br />Visual focus</p></div><div><span>03</span><strong>80s</strong><p>Neon color<br />Expressive typography</p></div></figure>;
+  return <figure className="print-explainer"><div className="print-art"><div className="print-safe"><span>Safe area</span><div className="print-artwork"><i /><i /><strong>Branded<br />creative</strong></div></div><span className="print-edge">Print boundary</span></div><ol><li><strong>Upload</strong><span>Bring branded images into the editor.</span></li><li><strong>Compose</strong><span>Position and resize the artwork.</span></li><li><strong>Check</strong><span>Review the print preview and safe-area warnings.</span></li></ol></figure>;
+}

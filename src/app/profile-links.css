@@ -1,0 +1,3 @@
+.profile-links{display:flex;flex-wrap:wrap;align-items:flex-start;gap:16px 28px}
+.contact-profile-links{margin-top:28px}
+.person-photo{display:block;width:232px;height:232px;max-width:100%;object-fit:cover;object-position:50% 25%;border-radius:16px;margin-bottom:28px}

@@ -1,0 +1,16 @@
+/* Wessel Studios. Source palette from the current Illustrator artwork. */
+:root {
+  --color-beet: #58013b;
+  --color-deep-teal: #0e4b4a;
+  --color-forest-green: #1f5d3a;
+  --color-eucalyptus: #a8c7b0;
+  --color-dusty-blue: #315e73;
+  --color-parchment: #f7f2e6;
+  --font-display: "Archivo Black", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --opacity-100: 1;
+  --opacity-90: .9;
+  --opacity-80: .8;
+  --opacity-70: .7;
+  --opacity-60: .6;
+}

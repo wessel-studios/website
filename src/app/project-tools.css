@@ -1,0 +1,7 @@
+.project-tools{list-style:none;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;font-size:.72rem;font-weight:650;line-height:1.5}
+.project-tools li{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.tool-icon{display:inline-block;width:17px;height:17px;flex:none;background:currentColor;mask:var(--tool-icon) center/contain no-repeat}
+.project-tools-card{margin:22px 0 0;padding-top:15px;border-top:1px solid color-mix(in srgb,currentColor 20%,transparent)}
+.project-tools-detail{margin:25px 0 0;font-size:.8rem}
+.project-tools-detail .tool-icon{width:19px;height:19px}
+@media(max-width:700px){.project-tools{gap:10px 20px}.project-tools-card{margin-top:18px;padding-top:13px;font-size:.68rem}}
