@@ -39,6 +39,9 @@ This block is written and re-added by `next dev`. Verify at `node_modules/next/d
   Vary circle radii and center positions to avoid uniform, concentric-looking layers.
 - The approved LinkedIn company-page cover is version 02:
   `public/brand/linkedin/wessel-studios-linkedin-cover-02.png` (1512x256).
+  Ryan approved the updated default on 2026-11-22 in Slack thread
+  `1795394938.150869`: the tagline is deep teal (`#0E4B4A`) and matches
+  the wordmark's full 450px width. Preserve this alignment and mobile legibility.
   Use it for the brand-guide preview and download. It has a large off-canvas
   beet circle creating a shallow curve across the top-right corner.
 

@@ -51,6 +51,20 @@ for (const option of options) {
   const expected = ["#58013B", "#0E4B4A", "#1F5D3A", "#A8C7B0", "#315E73"].sort();
   if (JSON.stringify(fills) !== JSON.stringify(expected)) throw Error("Expected exactly one circle per accent color");
   await page.evaluate(() => document.fonts.ready);
+  if (slim && option.id === "02") {
+    await page.locator(".tagline").evaluate(el => {
+      el.style.color = "#0E4B4A";
+      el.style.fontSize = "30px";
+      el.style.lineHeight = "1.2";
+      el.style.position = "absolute";
+      el.style.right = "0";
+      el.style.top = "148px";
+      el.style.margin = "0";
+      const width = el.getBoundingClientRect().width;
+      el.style.transformOrigin = "right center";
+      el.style.transform = `scale(${450 / width})`;
+    });
+  }
   await page.locator("img").evaluate(img => img.decode());
   const bounds = await page.locator(".identity").boundingBox();
   if (bounds.x < width / 2 || bounds.y + bounds.height > height - 30) throw Error("Text outside safe area");
