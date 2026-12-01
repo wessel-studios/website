@@ -4,6 +4,7 @@ export type Artifact = {
   status: string; caption: string; image: string; background: string;
 };
 export const artifacts: Artifact[] = [
+  { id: "runtime-substack-welcome", project: "runtime-leadership", projectName: "Runtime Leadership", title: "Substack welcome page", category: "Identity", status: "Brand asset", caption: "The welcome artwork adapts the publication’s promise and circuit paths to a wider canvas for new readers.", image: "/images/runtime-substack-welcome-20261130.webp", background: "#020c1b" },
   { id: "runtime-cover", project: "runtime-leadership", projectName: "Runtime Leadership", title: "LinkedIn cover", category: "Identity", status: "Brand asset", caption: "Runtime Leadership’s LinkedIn cover leads with practical guidance for software teams and technical work, framed by periwinkle circuit paths.", image: "/images/runtime-linkedin-cover-20261124.webp", background: "#020c1b" },
   { id: "runtime-lockup", project: "runtime-leadership", projectName: "Runtime Leadership", title: "Horizontal logo", category: "Identity", status: "Current identity", caption: "The horizontal lockup brings the circuit-like mark, publication name, and editorial promise together.", image: "/images/runtime.webp", background: "#020b1b" },
   { id: "runtime-mark", project: "runtime-leadership", projectName: "Runtime Leadership", title: "Standalone mark", category: "Identity", status: "Brand asset", caption: "The standalone mark gives the publication a recognizable signature at a smaller scale.", image: "/images/runtime-mark.webp", background: "#020b1b" },
