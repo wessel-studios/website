@@ -52,6 +52,8 @@ This block is written and re-added by `next dev`. Verify at `node_modules/next/d
 - Apply this rule to all new and edited content. Before deploying, check source
   and public text assets, plus rendered page text and metadata, for violations.
 - Runtime Leadership's logo and branding assets belong together in chapter 4.
+  Its current LinkedIn cover is `public/images/runtime-linkedin-cover-20261124.webp`,
+  using the saved default artwork with a prominent tagline and periwinkle circuit paths.
   Keep its promise section focused on editorial copy, without the explanatory diagram.
 - Do not add generic captions beneath diagrams, such as "Explanatory diagram"
   or "Interpretive map." Let the section copy and diagram labels provide context.
