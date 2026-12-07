@@ -9,6 +9,13 @@
 .logo-mosaic .artifact-image:focus-visible{outline:3px solid var(--beet);outline-offset:3px;z-index:1}
 @media(max-width:700px){.logo-mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(120px,32vw,220px);gap:8px}.logo-mosaic>figure[data-project]{grid-column:span 1;grid-row:span 1}.logo-mosaic>figure[data-artifact="runtime-lockup"]{grid-column:span 2;grid-row:span 2}.logo-mosaic>figure[data-artifact="true-logo"],.logo-mosaic>figure[data-artifact="runtime-cover"]{grid-column:span 2}.logo-mosaic .artifact-image img{padding:18px}}
 .logo-mosaic>figure[data-artifact="runtime-substack-welcome"]{grid-column:1/-1;grid-row:span 2}
+.project-image[data-project="cascade"]{height:auto;aspect-ratio:3840/1646}
+.project-image[data-project="cascade"] img{padding:0}
+.logo-mosaic>figure[data-artifact="cascade-header"]{grid-column:1/-1;grid-row:span 2}
+.logo-mosaic>figure[data-artifact="cascade-growth"],.logo-mosaic>figure[data-artifact="cascade-guesses"]{grid-row:span 3}
+.artifact-grid>figure[data-project="cascade"] .artifact-image img{padding:0}
+.artifact-grid:not(.logo-mosaic)>figure[data-artifact="cascade-growth"] .artifact-image,.artifact-grid:not(.logo-mosaic)>figure[data-artifact="cascade-guesses"] .artifact-image{height:auto;aspect-ratio:1290/2796}
+@media(max-width:700px){.logo-mosaic>figure[data-artifact="cascade-header"]{grid-row:span 1}.logo-mosaic>figure[data-artifact="cascade-growth"],.logo-mosaic>figure[data-artifact="cascade-guesses"]{grid-row:span 2}}
 .artifact-dialog{height:min(900px,94dvh);overflow:hidden}
 .lightbox-content{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 .lightbox-scroll{min-height:0;max-height:none;overflow:hidden;display:flex;align-items:center;justify-content:center}

@@ -16,7 +16,7 @@ export function Footer() {
 }
 export function ProjectArt({ project, detail = false }: { project: Project; detail?: boolean }) {
   if (project.slug === "truebadore") return <div className={`truebadore-lockup ${detail ? "truebadore-lockup-detail" : ""}`} role="img" aria-label="Truebadore airplane mark with stacked brand name"><Image src="/images/truebadore-logo.webp" alt="" width={2400} height={1285} sizes={detail ? "(max-width: 700px) 70vw, 440px" : "(max-width: 700px) 65vw, 320px"} /><span aria-hidden="true">TRUEBADORE</span></div>;
-  if (project.image) return <div className={`project-image ${detail ? "detail-image" : ""}`}><Image src={project.image} alt={project.imageAlt || project.name} fill sizes={detail ? "(max-width: 700px) 100vw, 70vw" : "(max-width: 700px) 100vw, 50vw"} /></div>;
+  if (project.image) return <div className={`project-image ${detail ? "detail-image" : ""}`} data-project={project.slug}><Image src={project.image} alt={project.imageAlt || project.name} fill sizes={detail ? "(max-width: 700px) 100vw, 70vw" : "(max-width: 700px) 100vw, 50vw"} /></div>;
   if (project.slug === "pebblepost") return <div className="system-art" aria-label="Conceptual diagram linking campaigns, creative, and insights"><div className="system-orbit" /><div className="system-core">P<span>Platform</span></div><span className="node node-one">01 / Campaigns</span><span className="node node-two">02 / Creative</span><span className="node node-three">03 / Insights</span></div>;
   return <div className="mirror-art" aria-label="Editorial illustration for The Fairfield Mirror"><span>THE FAIRFIELD</span><strong>MIRROR</strong><div className="editorial-lines"><i /><i /><i /></div><span className="mirror-bottom">A student voice. A digital future.</span></div>;
 }

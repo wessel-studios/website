@@ -48,7 +48,7 @@ export const projects: Project[] = [
     headline: "Every guess changes\nthe stack.",
     summary: "An upcoming word game where each guess plays across multiple boards, and every solve adds another word to juggle.",
     color: "#F7F2E6", ink: "#0E4B4A", accent: "#5B0F4A",
-    image: "/images/cascade-icon.webp", imageAlt: "Cascade app icon with a ceramic C tile over a colorful paint field",
+    image: "/images/cascade-store-header.webp", imageAlt: "Cascade App Store header with colorful circles, word tiles, and the line Solve a word. Grow the puzzle.",
     disciplines: ["Product strategy", "Brand design", "Mobile development"],
     role: "An original Wessel Studios game, bringing together game design, visual identity, and iOS development.",
     chapters: [],

@@ -1,9 +1,14 @@
 export type Artifact = {
   id: string; project: string; projectName: string; title: string;
-  category: "Identity" | "Web" | "Exploration";
+  category: "Identity" | "Web" | "Exploration" | "App Store";
   status: string; caption: string; image: string; background: string;
 };
 export const artifacts: Artifact[] = [
+  { id: "cascade-header", project: "cascade", projectName: "Cascade", title: "App Store header", category: "App Store", status: "Launch artwork", caption: "Overlapping circles in the studio palette frame the game's name, word tiles, and central mechanic.", image: "/images/cascade-store-header.webp", background: "#5b0f4a" },
+  { id: "cascade-search", project: "cascade", projectName: "Cascade", title: "App Store search artwork", category: "App Store", status: "Launch artwork", caption: "The circular identity adapts to the App Store's search presentation.", image: "/images/cascade-store-search.webp", background: "#5b0f4a" },
+  { id: "cascade-growth", project: "cascade", projectName: "Cascade", title: "Solve a word. Grow the puzzle.", category: "App Store", status: "Listing screenshot", caption: "The opening listing panel introduces the growing stack through gameplay and a bold headline.", image: "/images/cascade-store-growth.webp", background: "#5b0f4a" },
+  { id: "cascade-guesses", project: "cascade", projectName: "Cascade", title: "Every guess plays across the boards", category: "App Store", status: "Listing screenshot", caption: "A second listing panel shows how one guess contributes clues to several words at once.", image: "/images/cascade-store-guesses.webp", background: "#0e4b4a" },
+  { id: "cascade-icon", project: "cascade", projectName: "Cascade", title: "App icon", category: "Identity", status: "Game identity", caption: "A ceramic C tile and a colorful paint field give Cascade a recognizable home-screen presence.", image: "/images/cascade-icon.webp", background: "#f7f2e6" },
   { id: "runtime-substack-welcome", project: "runtime-leadership", projectName: "Runtime Leadership", title: "Substack welcome page", category: "Identity", status: "Brand asset", caption: "The welcome artwork adapts the publication’s promise and circuit paths to a wider canvas for new readers.", image: "/images/runtime-substack-welcome-20261130.webp", background: "#020c1b" },
   { id: "runtime-cover", project: "runtime-leadership", projectName: "Runtime Leadership", title: "LinkedIn cover", category: "Identity", status: "Brand asset", caption: "Runtime Leadership’s LinkedIn cover leads with practical guidance for software teams and technical work, framed by periwinkle circuit paths.", image: "/images/runtime-linkedin-cover-20261124.webp", background: "#020c1b" },
   { id: "runtime-lockup", project: "runtime-leadership", projectName: "Runtime Leadership", title: "Horizontal logo", category: "Identity", status: "Current identity", caption: "The horizontal lockup brings the circuit-like mark, publication name, and editorial promise together.", image: "/images/runtime.webp", background: "#020b1b" },

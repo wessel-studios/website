@@ -1,9 +1,9 @@
 export type Chapter = { label: string; title: string; body: string; artifacts?: string[]; flow?: string[]; visual?: "print" | "influences"; quote?: string; source?: string; metrics?: { value: string; label: string }[]; };
 export const journeys: Record<string, Chapter[]> = {
   "cascade": [
-    { label: "The game", title: "One guess.\nA growing challenge.", body: "Each five-letter guess applies across all active word boards. Solve a word and another joins the stack. Miss a word and you lose a slot. The challenge is to keep the stack alive while using clues from several words at once.", flow: ["Guess across the boards", "Solve and grow the stack", "Keep words in play"] },
+    { label: "The game", title: "One guess.\nA growing challenge.", body: "Each five-letter guess applies across all active word boards. Solve a word and another joins the stack. Miss a word and you lose a slot. The challenge is to keep the stack alive while using clues from several words at once.", artifacts: ["cascade-growth", "cascade-guesses"] },
     { label: "Ways to play", title: "A daily puzzle.\nDifferent scales.", body: "Mini, Cascade, and Jumbo explore the same core mechanic with different numbers of words. Daily challenges give players a shared puzzle to return to, while Blitz adds the pressure of a ticking clock." },
-    { label: "The experience", title: "Word tiles with\na little personality.", body: "A tactile tile identity anchors Cascade’s visual world. Customizable palettes, tile designs, and celebratory effects let players change the feel of the game, while shareable results capture how each run unfolded." },
+    { label: "The identity", title: "Word tiles with\na little personality.", body: "A tactile tile identity anchors Cascade’s visual world. The app icon and App Store artwork bring that identity into different formats, with the studio's rich palette and overlapping circles connecting the launch creative.", artifacts: ["cascade-header", "cascade-search", "cascade-icon"] },
     { label: "In development", title: "An original game.\nTaking shape on iOS.", body: "Cascade is an upcoming Wessel Studios venture. Development is focused on making the rules easy to learn, the feedback clear, and the experience rewarding to return to. The game is being refined ahead of a public launch." },
   ],
   "dataminr-mobile": [
