@@ -1,5 +1,11 @@
 export type Chapter = { label: string; title: string; body: string; artifacts?: string[]; flow?: string[]; visual?: "print" | "influences"; quote?: string; source?: string; metrics?: { value: string; label: string }[]; };
 export const journeys: Record<string, Chapter[]> = {
+  "cascade": [
+    { label: "The game", title: "One guess.\nA growing challenge.", body: "Each five-letter guess applies across all active word boards. Solve a word and another joins the stack. Miss a word and you lose a slot. The challenge is to keep the stack alive while using clues from several words at once.", flow: ["Guess across the boards", "Solve and grow the stack", "Keep words in play"] },
+    { label: "Ways to play", title: "A daily puzzle.\nDifferent scales.", body: "Mini, Cascade, and Jumbo explore the same core mechanic with different numbers of words. Daily challenges give players a shared puzzle to return to, while Blitz adds the pressure of a ticking clock." },
+    { label: "The experience", title: "Word tiles with\na little personality.", body: "A tactile tile identity anchors Cascade’s visual world. Customizable palettes, tile designs, and celebratory effects let players change the feel of the game, while shareable results capture how each run unfolded." },
+    { label: "In development", title: "An original game.\nTaking shape on iOS.", body: "Cascade is an upcoming Wessel Studios venture. Development is focused on making the rules easy to learn, the feedback clear, and the experience rewarding to return to. The game is being refined ahead of a public launch." },
+  ],
   "dataminr-mobile": [
     { label: "The context", title: "Connected experiences.\nA fragmented foundation.", body: "Dataminr’s mobile architecture used separate React Native modules, with native code bridging the experiences between them. That structure made the application more complex to work on as a whole, across both iOS and Android." },
     { label: "The implementation", title: "Simplification began\nin the code.", body: "Before leading the team, Ryan directly implemented work to simplify that architecture. The effort brought separate React Native experiences into a unified application, reducing reliance on native code to connect them." },

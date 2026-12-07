@@ -1,4 +1,4 @@
-export type ProjectTool = "Shopify" | "React" | "React Native" | "iOS" | "Android" | "Redux" | "Google Analytics" | "TypeScript" | "WordPress" | "Illustrator";
+export type ProjectTool = "Shopify" | "React" | "React Native" | "iOS" | "Android" | "Redux" | "Google Analytics" | "TypeScript" | "WordPress" | "Illustrator" | "Substack" | "Swift";
 export type Discipline = "Brand design" | "Web design" | "Web development" | "Mobile development" | "Content marketing" | "Product strategy";
 
 export type Project = {
@@ -28,7 +28,7 @@ export const projects: Project[] = [
   {
     slug: "runtime-leadership", name: "Runtime Leadership", category: "Owned venture · Publication", kind: "ventures",
     period: { start: 2026, end: "present" },
-    tools: ["Illustrator"],
+    tools: ["Illustrator", "Substack"],
     headline: "Engineering leadership.\nIn production.",
     summary: "Practical systems for engineers leading complex work and managers building reliable teams.",
     color: "#020b1b", ink: "#f4f4f6", accent: "#39f5aa",
@@ -40,6 +40,20 @@ export const projects: Project[] = [
       { title: "Built to keep learning.", body: "The publication is an ongoing owned venture: a place to develop ideas, share practical perspectives, and build an audience around the craft of leadership." }
     ],
     url: "https://runtimeleadership.substack.com", featured: true,
+  },
+  {
+    slug: "cascade", name: "Cascade", category: "Upcoming venture · iOS word game", kind: "ventures",
+    period: { start: 2026, end: "present" },
+    tools: ["Swift", "iOS"],
+    headline: "Every guess changes\nthe stack.",
+    summary: "An upcoming word game where each guess plays across multiple boards, and every solve adds another word to juggle.",
+    color: "#F7F2E6", ink: "#0E4B4A", accent: "#5B0F4A",
+    image: "/images/cascade-icon.webp", imageAlt: "Cascade app icon with a ceramic C tile over a colorful paint field",
+    disciplines: ["Product strategy", "Brand design", "Mobile development"],
+    role: "An original Wessel Studios game, bringing together game design, visual identity, and iOS development.",
+    chapters: [],
+    note: "Cascade is in development for iOS. Public launch details are still to come.",
+    featured: true,
   },
   {
     slug: "bizrate", name: "Bizrate", category: "Professional work · Ecommerce", kind: "work",
