@@ -5,13 +5,15 @@ const icons: Record<ProjectTool, string> = {
   Shopify: "shopify",
   React: "react",
   "React Native": "react",
-  iOS: "ios",
+  iOS: "apple",
   Android: "android",
   Redux: "redux",
   "Google Analytics": "googleanalytics",
   TypeScript: "typescript",
   WordPress: "wordpress",
   Illustrator: "adobeillustrator",
+  Substack: "substack",
+  Swift: "swift",
 };
 
 export function ProjectTools({ tools, detail = false }: { tools: ProjectTool[]; detail?: boolean }) {
