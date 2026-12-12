@@ -20,6 +20,6 @@ export function ProjectPage({ project: p }: { project: Project }) {
       {c.quote && <figure className="document-excerpt"><span className="eyebrow">From the project archive</span><blockquote>“{c.quote}”</blockquote><figcaption>{c.source}</figcaption></figure>}
       {c.artifacts && <Gallery ids={c.artifacts} />}
     </section>)}</div>
-    <section className="project-end">{p.note && <p className="project-note">{p.note}</p>}{p.url && <a className="pill-link" href={p.url} target="_blank" rel="noreferrer">{p.slug === "runtime-leadership" ? "Read Runtime Leadership" : p.slug === "pebblepost" ? "Visit Verastance today" : "Visit the publication today"} ↗</a>}<div className="project-end-links"><Link href="/work/gallery">Browse the artifact gallery ↗</Link><Link href="/contact">Have a project in mind? ↗</Link></div></section>
+    <section className="project-end">{p.note && <p className="project-note">{p.note}</p>}{p.url && <a className="pill-link" href={p.url} target="_blank" rel="noreferrer">{p.slug === "runtime-leadership" ? "Read Runtime Leadership" : p.slug === "pebblepost" ? "Visit Verastance today" : "Visit the publication today"} ↗</a>}<div className="project-end-links">{p.slug === "cascade" && <Link href="/ventures/cascade/privacy">Cascade privacy policy ↗</Link>}<Link href="/work/gallery">Browse the artifact gallery ↗</Link><Link href="/contact">Have a project in mind? ↗</Link></div></section>
   </main>;
 }
