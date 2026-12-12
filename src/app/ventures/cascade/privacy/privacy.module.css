@@ -1,0 +1,8 @@
+.policy{max-width:880px;margin-inline:auto;padding-bottom:100px}
+.policy h1{font-size:clamp(2.6rem,7vw,5rem);margin-bottom:16px}
+.policy>p,.policy section p{max-width:70ch;line-height:1.75}
+.policy section{margin-top:40px}
+.policy section h2{font-size:clamp(1.35rem,3vw,1.8rem);margin-bottom:14px}
+.policy section p+p{margin-top:16px}
+.policy section a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.updated{opacity:.7;margin-bottom:28px}
