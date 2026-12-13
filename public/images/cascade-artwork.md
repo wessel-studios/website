@@ -1,16 +1,19 @@
-# Cascade branded header
+# Cascade! Puzzles artwork
 
-Updated December 12, 2026 at Ryan's request: use the CASCADE tile-art wordmark
-instead of a SLATE example board in the branded header.
+Updated December 13, 2026 for the CASCADE! identity.
 
-`cascade-tile-wordmark.png` is rendered from Cascade's actual home-screen
-`.brand-wordmark`, using its Mahjong tiles, brand lettering and existing
-neutral/green/yellow color sequence. App source: Founders branch based on
-`d1ab09c`; the wordmark markup and styling are unchanged by the membership work.
+`cascade-tile-wordmark.png` uses the game's home-screen Mahjong tile styling
+and brand lettering. Its eight tiles spell CASCADE!, with the neutral, green,
+yellow, neutral, green, yellow, green, yellow color sequence. The exclamation
+point uses the same yellow tile as the letters.
 
 `cascade-store-header.webp` composites that transparent wordmark over the
-existing header background and retains the original tagline. The old plain-text
-title and SLATE board are removed. Canvas dimensions remain 2400 by 1029.
+existing header background and retains the original tagline. Canvas dimensions
+remain 2400 by 1029.
 
-SLATE in the separate gameplay illustrations demonstrates one five-letter guess
-across multiple boards. It is not used as the game name in those illustrations.
+`cascade-icon.webp` uses the updated game icon with ceramic C and
+exclamation-point tiles. Search and listing artwork use Cascade! Puzzles.
+The App Store title is Cascade! Daily Puzzles.
+
+SLATE in the gameplay illustrations demonstrates one five-letter guess across
+multiple boards. It is not used as the game name in those illustrations.
