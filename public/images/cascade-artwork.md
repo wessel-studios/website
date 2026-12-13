@@ -11,8 +11,8 @@ point uses the same yellow tile as the letters.
 existing header background and retains the original tagline. Canvas dimensions
 remain 2400 by 1029.
 
-`cascade-icon.webp` uses the updated game icon with ceramic C and
-exclamation-point tiles. Search and listing artwork use Cascade! Puzzles.
+`cascade-icon.webp` uses the approved game icon with a single ceramic C tile.
+Search and listing artwork use Cascade! Puzzles.
 The App Store title is Cascade! Daily Puzzles.
 
 SLATE in the gameplay illustrations demonstrates one five-letter guess across
